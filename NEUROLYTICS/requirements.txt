@@ -1,0 +1,24 @@
+# Core API framework
+fastapi
+uvicorn[standard]
+
+# Data & ML
+numpy
+pandas
+scikit-learn
+
+# RL & simulation
+gym
+matplotlib
+
+# Storage (SQLAlchemy ORM + Postgres driver)
+sqlalchemy
+psycopg2-binary
+
+# Utilities
+python-dotenv
+joblib
+
+# Dev & Testing
+pytest
+httpx
